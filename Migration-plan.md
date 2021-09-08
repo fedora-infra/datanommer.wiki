@@ -14,5 +14,6 @@
 1. Stop the current datanommer service
 1. Run the migration script again
 1. Start the new datanommer pod
+1. Update the proxies to point to the new datagrepper app in Openshift
 
 **End of the downtime window**
