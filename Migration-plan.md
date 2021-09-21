@@ -15,6 +15,7 @@
 1. Run the migration script again
 1. Start the new datanommer pod
 1. Update the proxies to point to the new datagrepper app in Openshift
+1. Merge the [Badges PR](https://pagure.io/fedora-infra/ansible/pull-request/791)
 1. Run the ansible playbook to update Badges to use the backported `datanommer.models` file
 
 **End of the downtime window**
